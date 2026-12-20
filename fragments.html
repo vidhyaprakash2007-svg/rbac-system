@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<header th:fragment="nav" class="topbar">
+  <a class="brand" th:href="@{/}">🔐 RBAC Portal</a>
+  <nav>
+    <a th:href="@{/}">Dashboard</a>
+    <a th:href="@{/manager}">Manager</a>
+    <a th:href="@{/admin/users}">Users</a>
+    <a th:href="@{/audit}">Audit Logs</a>
+    <form th:action="@{/logout}" method="post" class="inline"><button class="link-button" type="submit">Logout</button></form>
+  </nav>
+</header>
+</body>
+</html>

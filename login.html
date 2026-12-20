@@ -1,0 +1,6 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Login | RBAC</title><link rel="stylesheet" th:href="@{/css/style.css}"></head>
+<body class="auth-bg"><main class="auth-card"><div class="logo">🔐</div><h1>Welcome back</h1><p class="muted">Sign in to the RBAC Portal</p>
+<div class="success" th:if="${message}" th:text="${message}"></div><div class="error" th:if="${param.error}">Invalid username or password.</div><div class="success" th:if="${param.logout}">You have logged out.</div>
+<form th:action="@{/login}" method="post"><label>Username</label><input name="username" required autofocus placeholder="Enter username"><label>Password</label><input name="password" type="password" required placeholder="Enter password"><button class="primary full" type="submit">Sign in</button></form>
+<p class="muted small">New here? <a th:href="@{/register}">Create an account</a></p><p class="small muted">Demo admin: admin / ChangeMe123!</p></main></body></html>
